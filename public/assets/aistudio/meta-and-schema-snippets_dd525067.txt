@@ -1,0 +1,75 @@
+============================================================
+GINGER STUDIOS — SEO SNIPPETS
+Paste the block for each page inside that page's <head>.
+Deploy together with sitemap.xml and robots.txt at the site root.
+============================================================
+
+============ HOME PAGE  https://www.gingerstudios.com.ng/ ============
+<link rel="canonical" href="https://www.gingerstudios.com.ng/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ginger Studios">
+<meta property="og:title" content="Ginger Marketing Studio | Make Your Mark">
+<meta property="og:description" content="Bold creativity, clear strategy and thoughtful digital experiences. Explore Ginger Marketing Studio and Ginger Academy.">
+<meta property="og:url" content="https://www.gingerstudios.com.ng/">
+<meta property="og:image" content="https://www.gingerstudios.com.ng/public/assets/aistudio/Create_AI_website_course_cover_3f8077b6_2K_0a6e04cf.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ginger Marketing Studio | Make Your Mark">
+<meta name="twitter:description" content="Bold creativity, clear strategy and thoughtful digital experiences. Explore Ginger Marketing Studio and Ginger Academy.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Ginger Studios",
+  "url": "https://www.gingerstudios.com.ng/",
+  "email": "Gingeracademy@gmail.com",
+  "sameAs": []
+}
+</script>
+
+============ ACADEMY  https://www.gingerstudios.com.ng/academy/ ============
+Suggested improved title (keyword-led):
+<title>Build a Website with AI — No Coding | Ginger Academy Prompt2Website Course Nigeria</title>
+Suggested improved meta description:
+Learn to build and publish real websites using free AI tools — no coding, even on your phone. Prompt2Website by Ginger Academy. Enrol for ₦25,000.
+
+<link rel="canonical" href="https://www.gingerstudios.com.ng/academy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ginger Academy">
+<meta property="og:title" content="Ginger Academy | Prompt to Website">
+<meta property="og:description" content="Learn practical AI website design skills with Ginger Academy. Build, publish and learn to offer your skills as a service.">
+<meta property="og:url" content="https://www.gingerstudios.com.ng/academy/">
+<meta property="og:image" content="https://www.gingerstudios.com.ng/public/assets/aistudio/Create_AI_website_course_cover_3f8077b6_2K_0a6e04cf.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Prompt2Website — Build and Launch Websites with AI",
+  "description": "Learn how to build functional websites by chatting with AI. No coding. Free AI tools and hosting, learnable on a smartphone.",
+  "provider": {
+    "@type": "Organization",
+    "name": "Ginger Academy",
+    "sameAs": "https://www.gingerstudios.com.ng/academy/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "category": "Paid",
+    "price": "25000",
+    "priceCurrency": "NGN",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.gingerstudios.com.ng/academy/"
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "online",
+    "courseWorkload": "P7D"
+  }
+}
+</script>
+NOTE: the Course schema price (₦25,000) must match the visible page price.
+Fix the stale ₦15,000 preorder text on the page BEFORE or WHEN deploying this.
+
+============ PRIVACY  https://www.gingerstudios.com.ng/privacy/ ============
+<link rel="canonical" href="https://www.gingerstudios.com.ng/privacy/">
+Fix: this page currently reuses the HOMEPAGE meta description. Replace it with:
+<meta name="description" content="Privacy policy for Ginger Studios and Ginger Academy — how we handle your information, enquiries and data.">
