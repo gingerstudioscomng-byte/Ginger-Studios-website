@@ -28,8 +28,21 @@ for (const form of document.querySelectorAll('.enquiry-form')) {
     form.querySelector('.form-status').textContent = 'Your email draft is ready. Please review and send it in your email app. If your app did not open, use the email address alongside this form.';
   });
 }
+const getRollingTarget = () => {
+  const windowMs = 3 * 86400 * 1000;
+  const key = 'ginger_launch_offer_end';
+  const fallback = Date.now() + windowMs;
+  try {
+    const saved = Number(localStorage.getItem(key));
+    if (Number.isFinite(saved) && saved > Date.now() + 60000) return saved;
+    localStorage.setItem(key, String(fallback));
+  } catch {}
+  return fallback;
+};
+let rollingTarget = null;
 for (const timer of document.querySelectorAll('[data-countdown]')) {
-  const target = Date.parse(timer.dataset.countdown);
+  const mode = timer.dataset.countdown;
+  const target = mode === 'rolling-3d' ? (rollingTarget ??= getRollingTarget()) : Date.parse(mode);
   if (!Number.isFinite(target)) continue;
   const days = timer.querySelector('[data-cd="days"]');
   const hours = timer.querySelector('[data-cd="hours"]');
@@ -45,7 +58,7 @@ for (const timer of document.querySelectorAll('[data-countdown]')) {
       hours.textContent = '00';
       minutes.textContent = '00';
       seconds.textContent = '00';
-      if (label) label.textContent = 'Course is now live';
+      if (label) label.textContent = 'Offer ends soon';
       clearInterval(intervalId);
       return;
     }

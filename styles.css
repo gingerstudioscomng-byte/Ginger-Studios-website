@@ -388,16 +388,16 @@ h1 em, h2 em {
   border: 0;
 }
 
-.academy-page .preorder-cta {
+.academy-page .order-cta {
   position: relative;
   overflow: hidden;
   min-width: 215px;
   padding: 14px 40px;
-  animation: preorder-breathe 2.2s ease-in-out infinite;
+  animation: order-breathe 2.2s ease-in-out infinite;
   will-change: transform, box-shadow;
 }
 
-.academy-page .preorder-cta::after {
+.academy-page .order-cta::after {
   content: '';
   position: absolute;
   top: -25%;
@@ -407,20 +407,20 @@ h1 em, h2 em {
   background: linear-gradient(105deg, transparent 0%, rgba(255, 255, 255, .36) 50%, transparent 100%);
   transform: skewX(-22deg);
   pointer-events: none;
-  animation: preorder-sheen 3.6s ease-in-out infinite;
+  animation: order-sheen 3.6s ease-in-out infinite;
 }
 
-.academy-page .preorder-cta:hover {
+.academy-page .order-cta:hover {
   animation-play-state: paused;
   transform: translateY(-2px) scale(1.02);
 }
 
-.academy-page .nav-contact.preorder-cta {
+.academy-page .nav-contact.order-cta {
   min-width: 170px;
   padding: 13px 30px;
 }
 
-@keyframes preorder-breathe {
+@keyframes order-breathe {
   0%, 100% {
     transform: scale(1);
     box-shadow: 0 4px 14px rgba(60, 38, 30, .14);
@@ -431,7 +431,7 @@ h1 em, h2 em {
   }
 }
 
-@keyframes preorder-sheen {
+@keyframes order-sheen {
   0%, 62% {
     left: -45%;
     opacity: 0;
@@ -504,7 +504,7 @@ h1 em, h2 em {
   margin-top: 48px;
 }
 
-/* 5th section: Preorder offer & countdown */
+/* 5th section: Launch offer & countdown */
 .academy-page .offer-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
